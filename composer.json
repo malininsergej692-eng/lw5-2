@@ -1,0 +1,19 @@
+{
+    "name": "project/lw5",
+    "description": "Project using SnackLibrary",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../library"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "snack/library": "*@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
